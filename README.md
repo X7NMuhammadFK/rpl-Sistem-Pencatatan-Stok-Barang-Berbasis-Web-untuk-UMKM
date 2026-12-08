@@ -1,6 +1,25 @@
-# Stok UMKM
+# Rancang Bangun Sistem Pencatatan Stok Barang Berbasis Web untuk UMKM
 
-Sistem pencatatan stok barang untuk UMKM berbasis PHP dan MySQL. Mencatat barang masuk dan keluar, memantau stok minimum, dan menyediakan laporan yang bisa dicetak atau diunduh sebagai CSV.
+Dokumen Rekayasa Perangkat Lunak (RPL), diajukan untuk memenuhi persyaratan memperoleh gelar Sarjana.
+
+## Identitas
+
+| No | Nama | NPM |
+| :---: | --- | --- |
+| 1 | M. Feri Kurniawan | 202343502365 |
+| 2 | Wahyudin | 202343502344 |
+| 3 | Farhan Eka Aditia | 202343502348 |
+
+**Program Studi:** Teknik Informatika
+**Fakultas:** Teknik dan Ilmu Komputer
+**Universitas:** Universitas Indraprasta PGRI
+**Kota/Tahun:** Jakarta, 2026
+
+---
+
+## Tentang Aplikasi
+
+**Stok UMKM** adalah sistem pencatatan stok barang berbasis PHP dan MySQL. Aplikasi ini mencatat barang masuk dan keluar, memantau stok minimum, dan menyediakan laporan yang bisa dicetak atau diunduh sebagai CSV.
 
 ## Fitur
 
